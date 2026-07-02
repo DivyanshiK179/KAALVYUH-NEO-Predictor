@@ -54,6 +54,7 @@ Hazardous / Non-Hazardous
 
 # 🧠 Machine Learning Pipeline
 
+```
 NASA Dataset
       │
       ▼
@@ -82,6 +83,7 @@ Streamlit Deployment
       │
       ▼
 Real-Time Prediction
+```
 
 ---
 
