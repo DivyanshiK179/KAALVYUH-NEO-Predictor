@@ -226,12 +226,6 @@ Machine Learning Internship Project
 
 2026
 
----
-
-# 🤝 Connect With Me
-
-**Divyanshi Kesharwani**
-
 📧 Email: dkak.77765@gmail.com
 
 💼 LinkedIn: https://www.linkedin.com/in/divyanshi-kesharwani-656577328
