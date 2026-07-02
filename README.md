@@ -167,6 +167,7 @@ These parameters are processed by the trained Random Forest model to predict whe
 
 # 📂 Project Structure
 
+```
 KAALVYUH
 │
 ├── app.py
@@ -178,7 +179,7 @@ KAALVYUH
 ├── README.md
 │
 ├── Dataset
-
+```
 
 ---
 
