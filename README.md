@@ -228,8 +228,6 @@ Machine Learning Internship Project
 
 ---
 
----
-
 # 🤝 Connect With Me
 
 **Divyanshi Kesharwani**
