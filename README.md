@@ -228,6 +228,20 @@ Machine Learning Internship Project
 
 ---
 
+---
+
+# 🤝 Connect With Me
+
+**Divyanshi Kesharwani**
+
+📧 Email: dkak.77765@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/divyanshi-kesharwani-656577328
+
+💻 GitHub: https://github.com/DivyanshiK179
+
+---
+
 ## ⭐ If you found this project interesting, consider giving it a Star!
 
 ```
